@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111019">
+  <title>Hue Horizon — Forza paint library</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23eaff58'/%3E%3Ctext x='14' y='49' font-size='48' font-weight='900' font-family='sans-serif' fill='%23111019'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#" aria-label="Hue Horizon home"><span class="brand-mark">H<span>·</span></span><span>HUE<span class="brand-accent">/</span>HORIZON<small>THE PAINT CODE GARAGE</small></span></a>
+    <a class="header-link" href="#explore">EXPLORE THE GARAGE <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> YOUR NEXT BUILD STARTS HERE</div>
+        <h1>FIND YOUR<br><em>FINISH.</em></h1>
+        <p>From iconic factory colours to head-turning custom shades. Find the recipe, hit the garage, make it yours.</p>
+        <a class="cta" href="#explore">EXPLORE PAINTS <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="paint-disc disc-one"></div><div class="paint-disc disc-two"></div><div class="paint-disc disc-three"></div>
+        <div class="art-label"><span>THE PERFECT SHADE</span><strong>IS OUT THERE<span>.</span></strong></div>
+        <div class="art-index">01 / THE COLOUR COLLECTION</div>
+      </div>
+      <div class="hero-bottom"><span>THE COLOUR COLLECTION</span><span>BUILT FOR THE OPEN ROAD &nbsp; ↘</span></div>
+    </section>
+
+    <section id="explore" class="catalogue wrap">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span></span> THE GARAGE</div><h2>FIND YOUR <em>COLOUR.</em></h2><p>Big collection. One perfect colour. Let's find it.</p></div>
+        <div class="collection-count"><strong id="total-count">—</strong><span>PAINTS IN<br>THE COLLECTION</span></div>
+      </div>
+      <div class="filter-panel">
+        <div class="filter-title"><span>◈ &nbsp; DIAL IT IN</span><button type="button" id="reset">RESET FILTERS ↗</button></div>
+        <div class="filters">
+          <label class="search-field"><span>SEARCH THE COLLECTION</span><span class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Colour, make, code or keyword..." autocomplete="off"></span></label>
+          <label><span>MAKE</span><select id="make"><option value="">All makes</option></select></label>
+          <label><span>FINISH</span><select id="finish"><option value="">All finishes</option></select></label>
+          <label><span>RECIPE STATUS</span><select id="status"><option value="">All recipes</option><option value="ready">Complete</option><option value="check">Needs checking</option></select></label>
+        </div>
+      </div>
+      <div class="results-heading"><div><span class="results-marker"></span><strong id="result-count" aria-live="polite">LOADING PAINTS</strong></div><span>SWATCHES ARE APPROXIMATE</span></div>
+      <div id="message" class="message" role="status" hidden></div>
+      <div id="paint-grid" class="paint-grid"></div>
+      <nav class="pagination" aria-label="Paint result pages" hidden>
+        <button id="prev" type="button">← PREVIOUS</button><span id="page-info"></span><button id="next" type="button">NEXT →</button>
+      </nav>
+      <aside class="guide"><div class="guide-icon">i</div><div><strong>THE SMALL PRINT, MADE SIMPLE.</strong><p>Swatches are approximations, not exact in-game finishes. <b>L</b> and <b>R</b> are the left and right selectable positions for a displayed value; enter them as shown. Recipes marked “Check recipe” contain missing or unusual values from the original sheet.</p></div></aside>
+    </section>
+  </main>
+  <footer class="wrap"><div class="footer-brand">HUE<span>/</span>HORIZON <small>MADE FOR THE DRIVE.</small></div><p>Community-made. Not affiliated with Forza or Xbox.<br>Source sheet references <a href="https://www.gtplanet.net/forum/threads/forza-horizon-4-colour-creation-database-work-in-progress.384407/#post-12589813">GTPlanet's Forza Horizon 4 database</a>. Compatibility with future games is not guaranteed.</p></footer>
+</body>
+</html>
